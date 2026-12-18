@@ -1,0 +1,15 @@
+{
+  "name": "sleepy",
+  "owner": { "name": "Sam Whiteman" },
+  "metadata": {
+    "description": "Sleepy: a business-writing style skill in homage to the Nomad Investment Partnership letters."
+  },
+  "plugins": [
+    {
+      "name": "sleepy",
+      "source": "./",
+      "description": "Write updates, memos and letters that explain their reasoning, in the patient, candid style of Nick Sleep and Qais Zakaria's Nomad letters.",
+      "version": "1.0.0"
+    }
+  ]
+}

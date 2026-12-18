@@ -1,0 +1,10 @@
+{
+  "name": "sleepy",
+  "version": "1.0.0",
+  "description": "Write business communication (updates, memos, stakeholder letters, short notes) in a patient, first-principles, candid style inspired by Nick Sleep and Qais Zakaria's Nomad letters. Use for 'sleepy', 'Sleepy style', 'Nomad style' or 'write like Nick Sleep'.",
+  "author": { "name": "Sam Whiteman" },
+  "homepage": "https://github.com/blanchomme/sleepy",
+  "repository": "https://github.com/blanchomme/sleepy",
+  "license": "MIT",
+  "keywords": ["writing", "style", "business-writing", "nick-sleep", "nomad"]
+}
